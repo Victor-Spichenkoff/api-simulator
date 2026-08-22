@@ -75,13 +75,13 @@ npm run tsoa:update
 - Em um frontend, por exemplo, é possível alterar rapidamente entre API, sem alterar o código real
 ```dotenv
 # Para usar API de suporte (permite edição em tempo real)
-API_URL=http://localhost:2006/motoraApi
+API_URL=http://localhost:2006/example
 
 # Para testar com API real, mas rodando localmente
 #API_URL=https://localhost:5051
 
 # Para testar API em produção/homologação
-#API_URL=https://motora.api.com
+#API_URL=https://example.api.com
 
 ```
 - O código permanecerá intocado mesmo alterando a URL:
