@@ -1,0 +1,111 @@
+# Documentação Swagger
+routes/
+swagger/
+
+
+
+# =========================
+# Node.js / Express
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / output
+dist/
+build/
+out/
+.tmp/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage (tests)
+coverage/
+.nyc_output/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDEs & Editors
+# =========================
+
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Sublime
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+
+# Emacs
+*~
+
+# =========================
+# Uploads / arquivos gerados
+# =========================
+uploads/
+tmp/
+temp/
+
+
+# =========================
+# Docker
+# =========================
+.dockerignore
+docker-compose.override.yml
+
+# =========================
+# Testes
+# =========================
+jest.config.js
+jest.setup.js
+
+# =========================
+# Misc
+# =========================
+*.tgz
+*.bak
+*.old
+*.orig
+
+# =========================
+# Optional (descomente se quiser)
+# =========================
+# public/
+# *.pem
+# *.key
